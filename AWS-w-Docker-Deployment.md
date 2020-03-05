@@ -37,7 +37,7 @@ I have installed docker via Docker Hub, first I deploy my docker file into Docke
 AWS SETUP : [https://youtu.be/U7fNN9bCles](https://youtu.be/U7fNN9bCles)
 ***
 # 5. Special Issue 1 (What happens when instances stop working ?)
-<br> After the instances stop working, the data is stored and can be modified by the administrator. Any bug-fixes can be done at this time. The only charge which taken is for the storage costs.
+<br> After the instances stop working, what happens to the data on any ephemeral store volumes? Data is automatically saved in an EBS volume. Data is unavailable until the instance is restarted. Data will be deleted and will no longer be accessible. Any bug-fixes can be done at this time. The only charge which taken is for the storage costs.
 
 ***
 # 6. Special Issue 2 (What happens when you reboot a instance and what can you do?)
