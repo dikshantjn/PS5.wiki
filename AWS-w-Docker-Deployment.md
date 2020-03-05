@@ -24,3 +24,22 @@ I have installed docker via Docker Hub, first I deploy my docker file into Docke
 
 ***
 # 3. Issues
+### In this project we tried to use dockerhub to make docker containers for images and use them on amazon ec2 ubuntu server.
+
+### 1. while using the command "docker build ." we get an error : "Directory name should be in lowercase"
+
+### 2. However after installing all files such as ruby, rails and sqlite on the ubuntu serve, while trying to run the "docker-compose.yml" file we encountered an error saying: "ERROR: The Compose file '.\docker-compose.yml' is invalid because: ###services.web.build contains an invalid type, it should be a string, or an object"
+### Thus we were not able to complete the full project.
+
+***
+# 4. Youtube-URL
+
+
+***
+# 5. Special Issue 1 (What happens when instances stop working ?)
+<br> After the instances stop working, the data is stored and can be modified by the administrator. Any bug-fixes can be done at this time. The only charge which taken is for the storage costs.
+
+***
+# 6. Special Issue 2 (What happens when you reboot a instance and what can you do?)
+<br> An instance reboot is equivalent to an operating system reboot. In most cases, it takes only a few minutes to reboot your instance. When you reboot an instance, it keeps its public DNS name (IPv4), private IPv4 address, IPv6 address (if applicable), and any data on its instance store volumes.
+<br> We can create rules to schedule reboots of our instances.
